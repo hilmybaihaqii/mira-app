@@ -114,7 +114,7 @@ class _CommunityScreenState extends State<CommunityScreen> {
       backgroundColor: const Color(0xFFF8FAFC),
       appBar: AppBar(
         title: const Text(
-          "Timeline",
+          "Community",
           style: TextStyle(
             fontWeight: FontWeight.bold,
             color: AppColors.textMain,
